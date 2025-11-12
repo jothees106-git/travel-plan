@@ -1,0 +1,76 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #304766;
+  width: 1366px;
+  height: 93px;
+}
+
+.travel-trip-header {
+  height: 44px;
+  top: 25px;
+  left: 162px;
+  font-family: 'Caveat';
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 44px;
+  letter-spacing: 0.1px;
+  color: #ffffff;
+}
+
+.nav-items {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+}
+
+.nav-name {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.logout-button {
+  color: #304766;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 550;
+  width: 103px;
+  height: 48px;
+  padding: 12px 24px 12px 24px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  gap: 8px;
+  border: none;
+}
+
+.nav-link {
+  text-decoration: none;
+}
+
+.active-Header {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .active-Header {
+    display: none;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+  .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #304766;
+    width: 730px;
+    height: 93px;
+  }
+}

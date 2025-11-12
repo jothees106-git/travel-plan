@@ -1,0 +1,137 @@
+.login-bg-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.login-container {
+  width: 485px;
+  height: 472px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 576px) {
+  .login-container {
+    width: 328px;
+    height: 472px;
+    top: 164px;
+    left: 16px;
+  }
+}
+
+.input-element-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.travel-trip {
+  color: #334155;
+  font-family: 'Caveat';
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 44px;
+  letter-spacing: 0.1px;
+}
+
+.label {
+  font-weight: 500px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #334155;
+  letter-spacing: 0.2px;
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 352px;
+  height: 38px;
+  top: 362.5px;
+  left: 507px;
+  border-radius: 8px;
+  border: 1px solid #64748b;
+  padding: 8px 8px 8px 12px;
+  gap: 24px;
+  color: #64748b;
+}
+
+@media (max-width: 576px) {
+  .input {
+    width: 272px;
+    height: 38px;
+  }
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper .input {
+  width: 100%;
+  padding-right: 40px; /* space for icon */
+}
+
+@media (max-width: 576px) {
+  .password-wrapper .input {
+    width: 272px;
+    height: 38px;
+  }
+}
+
+.password-wrapper .eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-button {
+  width: 352px;
+  height: 44px;
+  top: 522.5px;
+  left: 507px;
+  border-radius: 8px;
+  border: none;
+  background-color: #304766;
+  padding: 12px 24px 12px 24px;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+@media (max-width:576px){
+  .login-button{
+    width: 272px;
+    height: 44px;
+  }
+}
+
+
+.login-button-container {
+  margin-top: 30px;
+}
+
+.from-container {
+  margin-top: 20px;
+}
+
+.error-msg {
+  color: #ef4444;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}

@@ -1,0 +1,51 @@
+.mb-nav-items {
+  display: flex;
+  width: 324px;
+  align-items: center;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+@media (max-width: 576px) {
+  .mb-header-container {
+    width: 360px;
+    display: flex;
+    justify-content: center;
+    border: 1px solid #d0d9e6;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+  }
+}
+
+.mb-img-logout-button {
+  height: 30px;
+  width: 30px;
+  background-color: transparent;
+  border: none;
+}
+
+.mb-nav-link-item {
+  color: #007bff;
+}
+
+.logo {
+  height: 20px;
+  width: 20px;
+  color: #007bff;
+}
+
+/* 🩶 Default icon color (non-active) */
+.mb-nav-link-item img {
+  width: 28px;
+  height: 28px;
+}
+
+/* 🔵 Active tab underline */
+.active-tab {
+  border-bottom: 3px solid #007bff; /* blue underline */
+}
+
+/* Optional: keep active icon same color or make blue */
