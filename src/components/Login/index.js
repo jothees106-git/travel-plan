@@ -1,7 +1,7 @@
 import {Component} from 'react'
 import {Redirect} from 'react-router-dom'
 import Cookies from 'js-cookie'
-//import {FaEye, FaEyeSlash} from 'react-icons/fa'
+// import {FaEye, FaEyeSlash} from 'react-icons/fa'
 import {Eye, EyeSlash} from 'iconsax-reactjs'
 import './index.css'
 
@@ -56,7 +56,11 @@ class Login extends Component {
             className="input"
             placeholder="Password"
           />
-          <span className="eye-icon" onClick={this.togglePassword}>
+          <button
+            className="eye-icon"
+            onClick={this.togglePassword}
+            type="button"
+          >
             {passwordVisible ? (
               <EyeSlash
                 data-testid="show-password"
@@ -66,7 +70,7 @@ class Login extends Component {
             ) : (
               <Eye size="20" varient="Linear" />
             )}
-          </span>
+          </button>
         </div>
       </>
     )
@@ -102,7 +106,7 @@ class Login extends Component {
   }
 
   render() {
-    const {username, password, errorMsg} = this.state
+    const {errorMsg} = this.state
     const jwtToken = Cookies.get('jwt_token')
     if (jwtToken !== undefined) {
       return <Redirect to="/" />

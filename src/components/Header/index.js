@@ -5,7 +5,6 @@ import './index.css'
 const Header = props => {
   const {history, location} = props
   const onClickLogout = () => {
-    const {history} = props
     Cookies.remove('jwt_token')
     history.replace('/login')
   }
@@ -40,6 +39,7 @@ const Header = props => {
         </li>
       </ul>
       <button
+        type="button"
         className="logout-button"
         onClick={onClickLogout}
         data-testid="logout-button"

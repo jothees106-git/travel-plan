@@ -23,13 +23,16 @@ const Home = () => {
               tourist destinations.
             </p>
             <Link to="/book-a-new-trip">
-              <button className="book-a-new-trip">Book a New Trip</button>
+              <button className="book-a-new-trip" type="button">
+                Book a New Trip
+              </button>
             </Link>
           </div>
 
           <img
             src="https://i.postimg.cc/c42BgdQB/image-5-5.png"
             className="home-image"
+            alt="home-image"
           />
         </div>
       </div>

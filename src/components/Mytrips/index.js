@@ -1,6 +1,6 @@
 import './index.css'
-import ReactContext from '../../context/ReactContext'
 import {Link} from 'react-router-dom'
+import ReactContext from '../../context/ReactContext'
 import Header from '../Header'
 import MobileHeader from '../MobileHeader'
 
@@ -28,7 +28,7 @@ const Mytrips = () => (
                   When you book a trip, you will see your trip details here.
                 </p>
                 <Link to="/book-a-new-trip">
-                  <button className="mytrip-book-button">
+                  <button className="mytrip-book-button" type="button">
                     Book a New Trip
                   </button>
                 </Link>
@@ -48,6 +48,7 @@ const Mytrips = () => (
                       </div>
 
                       <button
+                        type="button"
                         className="mytrip-cancel-button"
                         onClick={() => onToggleDelete(each.id)}
                       >

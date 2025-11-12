@@ -45,6 +45,7 @@ const MobileHeader = props => {
         <li>
           <button
             className="mb-img-logout-button mb-nav-link-item"
+            type="button"
             onClick={onClickLogout}
           >
             <img
