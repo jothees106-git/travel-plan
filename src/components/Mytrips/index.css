@@ -184,7 +184,7 @@
   }
 }
 
-@media (min-width: 577px)  and (max-width: 768px){
+@media (min-width: 577px) and (max-width: 768px) {
   .mytrip-bg-container {
     width: 730px;
   }
